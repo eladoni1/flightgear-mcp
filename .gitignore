@@ -1,0 +1,5 @@
+# build
+server_flightgear
+*.o
+
+.vscode/
